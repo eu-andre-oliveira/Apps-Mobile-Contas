@@ -1,0 +1,30 @@
+# Regras gerais do repositório. As de cada projeto ficam em
+# contas-api/.gitignore e contas_app/.gitignore.
+
+# Configuração local com a string de conexão do banco.
+# Modelo: contas-api/Api/appsettings.Development.example.json
+appsettings.Development.json
+appsettings.*.local.json
+secrets.json
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Chaves e certificados (incluindo a keystore do APK de release)
+*.jks
+*.keystore
+key.properties
+*.pfx
+*.p12
+*.pem
+
+# IDE e sistema
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Configuração local do Claude Code
+.claude/settings.local.json
